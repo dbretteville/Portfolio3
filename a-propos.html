@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="À propos de Damien Bretteville et sa veille informatique."
+    />
+    <title>À propos — Damien Bretteville</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span>Damien Bretteville</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a class="active" href="a-propos.html">À propos</a>
+        <a href="index.html#projets">Projets</a>
+        <a href="contact.html">Contact</a>
+        <a class="cv-nav-link" href="cv.pdf" download>CV ↓</a>
+      </nav>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Activer le mode sombre"
+        title="Changer de thème"
+      >
+        <span class="theme-icon">◐</span>
+        <span class="theme-label">MODE</span>
+      </button>
+      <a class="header-contact" href="contact.html">
+        Me contacter <span>↗</span>
+      </a>
+    </header>
+    <main class="inner-page about-page">
+      <p class="eyebrow"><i class="status-dot"></i> QUI SUIS-JE ?</p>
+      <h1>À propos<span class="accent">.</span></h1>
+      <div class="about-intro">
+        <p class="lead">
+          Passionné par l’informatique depuis le collège, j’ai choisi un parcours
+          professionnalisant axé sur ce domaine. Les projets et les stages de ma
+          formation me permettent d’y développer mes compétences. Je suis
+          particulièrement intéressé par la science des données et la
+          cybersécurité, deux domaines vers lesquels je souhaite m’orienter en
+          école d’ingénieurs après mon BUT.
+        </p>
+
+      </div>
+      <section class="watch-section" aria-labelledby="veille-title">
+        <div class="watch-heading">
+          <div>
+            <p class="eyebrow">MES SOURCES DE VEILLE</p>
+            <h2 id="veille-title">Veille informatique<span class="accent">.</span></h2>
+          </div>
+        </div>
+        <div class="watch-grid">
+          <article class="watch-card">
+            <div class="watch-card-top">
+              <span class="watch-mark">R</span>
+            </div>
+            <h3>Reddit</h3>
+            <p>
+              Reddit rassemble des échanges autour de la programmation, des
+              outils et des pratiques du numérique.
+            </p>
+          </article>
+          <article class="watch-card">
+            <div class="watch-card-top">
+              <span class="watch-mark">GH</span>
+            </div>
+            <h3>GitHub</h3>
+            <p>
+              GitHub permet de découvrir des projets libres, de consulter leur
+              code et de repérer les technologies utilisées.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© <span data-year></span> Damien Bretteville</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Belfort Pop Con, plateforme web de gestion d'une convention pop culture réalisée en équipe dans le cadre d'une SAE S3-S4."
+    />
+    <title>Belfort Pop Con — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span>Damien Bretteville</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="a-propos.html">À propos</a>
+        <a class="active" href="index.html#projets">Projets</a>
+        <a href="contact.html">Contact</a>
+        <a class="cv-nav-link" href="cv.pdf" download>CV ↓</a>
+      </nav>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Activer le mode sombre"
+        title="Changer de thème"
+      >
+        <span class="theme-icon">◐</span><span class="theme-label">MODE</span>
+      </button>
+      <a class="header-contact" href="contact.html"
+        >Me contacter <span>↗</span></a
+      >
+    </header>
+    <main class="inner-page project-detail">
+      <p class="eyebrow">
+        <i class="status-dot"></i> SAE S3-S4 · PROJET D’ÉQUIPE
+      </p>
+      <h1>Belfort<br />Pop Con<span class="accent">.</span></h1>
+      <p class="lead project-intro">
+        Dans le cadre de cette SAE, j’ai participé à la réalisation en équipe
+        d’une plateforme web dédiée à l’organisation d’une convention pop
+        culture.
+      </p>
+      <figure class="project-cover">
+        <img
+          src="images/belfort-pop-con-accueil.png"
+          alt="Page d’accueil de la plateforme Belfort Pop Con, avec la navigation et la vue de la convention."
+        />
+        <figcaption>Accueil de la plateforme Belfort Pop Con.</figcaption>
+      </figure>
+      <div class="project-detail-grid">
+        <article class="project-story">
+          <h2>Le projet</h2>
+          <p>
+            Belfort Pop Con propose une carte interactive pour repérer les
+            stands et les espaces de l’événement, ainsi qu’un programme
+            d’activités avec inscriptions, gestion d’équipes et classements. La
+            plateforme comprend aussi une billetterie, des boutiques de
+            prestataires et un panier d’achat.
+          </p>
+          <p>
+            Les visiteurs, prestataires et administrateurs disposent d’espaces
+            adaptés à leur rôle. Les organisateurs peuvent gérer le contenu,
+            consulter le suivi des ventes et des statistiques, et traiter les
+            demandes via un système de support. L’interface prend également en
+            charge plusieurs langues.
+          </p>
+          <h2>Ma contribution</h2>
+          <p>
+            Je me suis principalement occupé du panier et de la billetterie,
+            ainsi que de la partie statistiques. J’ai travaillé sur le parcours
+            d’achat des billets et sur la consultation des ventes par les
+            organisateurs. La vue de statistiques présente notamment les ventes
+            de billets et de navettes, avec des options d’export CSV et JSON.
+          </p>
+        </article>
+        <aside class="project-skills">
+          <p class="eyebrow">COMPÉTENCES MOBILISÉES</p>
+          <section class="skill-group">
+            <h2>Interface</h2>
+            <div class="skill-items">
+              <span>Vue 3</span><span>Vite</span><span>Pinia</span
+              ><span>Vue Router</span><span>Tailwind CSS</span
+              ><span>Vue I18n</span><span>OpenLayers</span><span>Axios</span>
+            </div>
+          </section>
+          <section class="skill-group">
+            <h2>Backend & données</h2>
+            <div class="skill-items">
+              <span>Node.js</span><span>Express</span><span>API REST</span
+              ><span>MySQL</span><span>JWT</span><span>bcrypt</span
+              ><span>Multer</span><span>Swagger</span>
+            </div>
+          </section>
+          <section class="skill-group">
+            <h2>Conception applicative</h2>
+            <div class="skill-items">
+              <span>Application web</span><span>Gestion des rôles</span
+              ><span>Interface multilingue</span><span>Travail en équipe</span>
+            </div>
+          </section>
+        </aside>
+      </div>
+      <figure class="project-evidence">
+        <img
+          src="images/belfort-pop-con-statistiques.png"
+          alt="Espace organisateur affichant les statistiques de ventes, les totaux de billets et navettes, et les boutons d’export CSV et JSON."
+        />
+        <figcaption>
+          La page de statistiques des ventes, liée à ma contribution au suivi
+          des billets et de la billetterie.
+        </figcaption>
+      </figure>
+      <div class="project-actions">
+        <a
+          class="text-link"
+          href="https://github.com/Pierrick-B/SAE-S3-S4"
+          target="_blank"
+          rel="noopener noreferrer"
+          >VOIR LE DÉPÔT GITHUB <span>↗</span></a
+        ><a class="text-link" href="index.html#projets">← RETOUR AUX PROJETS</a>
+      </div>
+    </main>
+    <footer>
+      <span>© <span data-year></span> Damien Bretteville</span
+      >
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio — Accueil</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span>Damien Bretteville</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="a-propos.html">À propos</a>
+        <a class="active" href="index.html#projets">Projets</a>
+        <a href="contact.html">Contact</a>
+        <a class="cv-nav-link" href="cv.pdf" download>CV ↓</a>
+      </nav>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Activer le mode sombre"
+        title="Changer de thème"
+      >
+        <span class="theme-icon">◐</span
+        ><span class="theme-label">MODE</span></button
+      ><a class="header-contact" href="contact.html"
+        >Me contacter <span>↗</span></a
+      >
+    </header>
+    <main>
+      <section class="hero" id="accueil">
+        <p class="eyebrow"><i class="status-dot"></i> PORTFOLIO PERSONNEL</p>
+        <h1>
+          <br /><span class="name-placeholder"
+            >Damien Bretteville</span
+          >.</span>
+        </h1>
+        <div class="hero-bottom">
+          <p class="hero-copy">
+            Je suis actuellement en 3ème année de Bachelor Universitaire de Technologie (BUT) informatique à L'IUT Nord-Franche-Comté et
+            je suis à la recherche d'un stage en développement informatique.
+          
+          </p>
+          <a class="scroll-link" href="#projets"
+            >↓ &nbsp; DÉCOUVRIR LES PROJETS</a
+          >
+        </div>
+      </section>
+      <section class="projects section-wrap" id="projets">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SÉLECTION</p>
+            <h2>Projets<span class="accent">.</span></h2>
+          </div>
+          <p class="section-note">Quelques réalisations<br />à découvrir.</p>
+        </div>
+        <div class="project-grid">
+          <a class="project-card" href="projet-stage.html"
+            ><div class="project-visual visual-one">
+              <span class="project-number">01</span
+              ><span class="circle-arrow">↗</span>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Suivi des packages Python</h3>
+                <p>Application web · Stage au CASD</p>
+              </div>
+              <span class="project-tag">Développement</span>
+            </div>
+            <p class="project-teaser">
+              Une application pour faciliter le suivi et la lecture des
+              validations de packages Python.
+            </p></a
+          ><a class="project-card" href="projet-sae.html"
+            ><div class="project-visual visual-two">
+              <img
+                class="project-thumbnail"
+                src="images/belfort-pop-con-accueil.png"
+                alt="Aperçu de la page d’accueil Belfort Pop Con"
+              />
+              <span class="project-number">02</span>
+              <span class="circle-arrow">↗</span>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Belfort Pop Con</h3>
+                <p>Plateforme événementielle · SAE S3-S4</p>
+              </div>
+              <span class="project-tag">Projet d’équipe</span>
+            </div>
+            <p class="project-teaser">
+              Je me suis surtout occupé du panier, de la billetterie et des
+              statistiques de vente.
+            </p></a
+          ><a class="project-card" href="projet-minmax.html"
+            ><div class="project-visual visual-three">
+              <img
+                class="project-thumbnail project-thumbnail--game"
+                src="images/puissance-x-plateau-recadre.png"
+                alt="Aperçu du plateau du jeu Puissance X"
+              />
+              <span class="project-number">03</span>
+              <span class="circle-arrow">↗</span>
+            </div>
+            <div class="project-meta">
+              <div>
+                <h3>Puissance X</h3>
+                <p>Jeu de stratégie · Java</p>
+              </div>
+              <span class="project-tag">Projet d’équipe</span>
+            </div>
+            <p class="project-teaser">
+              Un jeu d’alignement configurable, avec un bot dont j’ai
+              principalement développé la stratégie MinMax.
+            </p></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© <span data-year></span> Damien Bretteville</span
+      >
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+
+
+
+

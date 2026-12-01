@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Puissance X, jeu de stratégie en Java avec une grille configurable et un bot MinMax."
+    />
+    <title>Puissance X — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span>Damien Bretteville</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="a-propos.html">À propos</a>
+        <a class="active" href="index.html#projets">Projets</a>
+        <a href="contact.html">Contact</a>
+        <a class="cv-nav-link" href="cv.pdf" download>CV ↓</a>
+      </nav>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Activer le mode sombre"
+        title="Changer de thème"
+      >
+        <span class="theme-icon">◐</span><span class="theme-label">MODE</span>
+      </button>
+      <a class="header-contact" href="contact.html"
+        >Me contacter <span>↗</span></a
+      >
+    </header>
+    <main class="inner-page project-detail">
+      <p class="eyebrow">
+        <i class="status-dot"></i> SAE 1-2-6 · PROJET D’ÉQUIPE · JEU DE STRATÉGIE
+      </p>
+      <h1>Puissance X<span class="accent">.</span></h1>
+      <p class="lead project-intro">
+        Ce projet met en avant ma capacité à concevoir la logique d’un jeu de
+        stratégie et à développer une intelligence artificielle capable
+        d’évaluer plusieurs possibilités.
+      </p>
+      <figure class="project-cover project-cover--game">
+        <img
+          src="images/puissance-x-plateau-recadre.png"
+          alt="Plateau du jeu Puissance X avec des pions rouges et jaunes alignés."
+        />
+        <figcaption>Une partie de Puissance X en cours.</figcaption>
+      </figure>
+      <div class="project-detail-grid">
+        <article class="project-story">
+          <h2>Le projet</h2>
+          <p>
+            Puissance X reprend le principe d’un jeu d’alignement sur une grille
+            configurable. Les joueurs choisissent le nombre de lignes et de
+            colonnes, ainsi que le nombre de pions à aligner pour gagner. La
+            partie peut se jouer à deux, contre un bot ou entre deux bots.
+          </p>
+          <p>
+            Le jeu vérifie les alignements horizontaux, verticaux et diagonaux,
+            met à jour le résultat de la partie et gère les coups possibles sur
+            le plateau. Deux stratégies de bot sont proposées : une stratégie
+            logique et une stratégie fondée sur l’évaluation des coups.
+          </p>
+          <h2>Ma contribution : l’algorithme MinMax</h2>
+          <p>
+            J’ai principalement travaillé sur la prise de décision du bot.
+            L’algorithme examine les coups jouables, repère une victoire
+            immédiate ou bloque un alignement gagnant de l’adversaire, puis
+            compare les options à l’aide d’un score. Cette évaluation tient
+            compte de la position sur le plateau, des alignements possibles et
+            des menaces créées au tour suivant.
+          </p>
+          <p>
+            Ce travail m’a amené à représenter les états du plateau, simuler des
+            coups et traduire une stratégie de jeu en règles évaluables par le
+            programme.
+          </p>
+        </article>
+        <aside class="project-skills">
+          <p class="eyebrow">COMPÉTENCES MOBILISÉES</p>
+          <section class="skill-group">
+            <h2>Développement</h2>
+            <div class="skill-items">
+              <span>Java</span><span>JavaFX</span
+              ><span>Programmation objet</span
+              ><span>Intelligence artificielle</span><span>MinMax</span
+              ><span>Évaluation heuristique</span
+              ><span>Recherche du meilleur coup</span
+              ><span>Simulation de coups</span
+              ><span>Détection de victoire</span>
+            </div>
+          </section>
+          <section class="skill-group">
+            <h2>Qualité</h2>
+            <div class="skill-items">
+              <span>Tests unitaires</span><span>JUnit</span><span>Mockito</span>
+            </div>
+          </section>
+        </aside>
+      </div>
+      <div class="project-actions">
+        <a class="text-link" href="index.html#projets">← RETOUR AUX PROJETS</a>
+      </div>
+    </main>
+    <footer>
+      <span>© <span data-year></span> Damien Bretteville</span
+      >
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
