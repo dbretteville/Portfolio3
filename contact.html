@@ -28,17 +28,91 @@
       ><a class="header-contact" href="contact.html">Me contacter ↗</a>
     </header>
     <main class="inner-page contact-page">
-      <h1>Me contacter<span class="accent">.</span></h1>
+      <h1>Contact<span class="accent">.</span></h1>
       <div class="contact-layout">
         <div class="contact-details">
-          <a href="mailto:damien.bretteville@edu.univ-fcomte.fr" class="contact-line"
-            ><span>E-MAIL</span><strong>damien.bretteville@edu.univ-fcomte.fr</strong><b>↗</b></a
+          <a
+            href="mailto:damien.bretteville@edu.univ-fcomte.fr"
+            class="contact-line"
+            ><span>E-MAIL</span
+            ><strong>damien.bretteville@edu.univ-fcomte.fr</strong><b>↗</b></a
           >
           <div class="contact-line">
             <span>RÉSEAUX</span><strong>https://github.com/dbretteville</strong
             ><b>↗</b>
           </div>
         </div>
+        <form class="contact-form" id="contact-form">
+          <div class="contact-form-heading">
+            <h2>Envoyer un message</h2>
+            <p><span>*</span> Champs obligatoires</p>
+          </div>
+
+          <div class="contact-fields">
+            <div class="contact-field">
+              <label for="contact-last-name">Nom <span>*</span></label>
+              <input
+                id="contact-last-name"
+                name="lastName"
+                type="text"
+                autocomplete="family-name"
+                required
+              />
+            </div>
+            <div class="contact-field">
+              <label for="contact-first-name">Prénom <span>*</span></label>
+              <input
+                id="contact-first-name"
+                name="firstName"
+                type="text"
+                autocomplete="given-name"
+                required
+              />
+            </div>
+            <div class="contact-field contact-field--full">
+              <label for="contact-email">Adresse e-mail <span>*</span></label>
+              <p class="contact-hint">Format attendu : nom@exemple.fr</p>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="contact-field contact-field--full">
+              <label for="contact-subject">Objet <span>*</span></label>
+              <input
+                id="contact-subject"
+                name="subject"
+                type="text"
+                required
+              />
+            </div>
+            <div class="contact-field contact-field--full">
+              <label for="contact-message">Message <span>*</span></label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="7"
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <label class="contact-consent" for="contact-consent">
+            <input id="contact-consent" name="consent" type="checkbox" required />
+            <span
+              >En envoyant ce formulaire, j’accepte que mes informations soient
+              utilisées uniquement pour me recontacter. <b>*</b></span
+            >
+          </label>
+
+          <button class="contact-submit" type="submit">Envoyer le message</button>
+          <p class="contact-note">
+            Ton application de messagerie s’ouvrira avec le message prérempli.
+          </p>
+        </form>
       </div>
     </main>
     <footer>
